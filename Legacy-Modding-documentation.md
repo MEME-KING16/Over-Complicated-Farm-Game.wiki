@@ -8,7 +8,8 @@ new Advancement("My New Advancement","game.stats.lifetimewheat > 1000")
 ```
 
 # Creating custom Crops(added v0.2.0-DEV-SNAPSHOT+20250125)
-## v0.2.0-DEV-SNAPSHOT+20250129 - latest
+## v0.2.0-DEV-SNAPSHOT+20250227 - latest
+## v0.2.0-DEV-SNAPSHOT+20250129 - v0.2.0-DEV-SNAPSHOT+20250224
 ```javascript
 new Croptype(name, svg_icon_for_crop, svg_icon_for_infected_crop, svg_icon_for_growing_crop, svg_icon_for_infected_growing_crop, cropbuy, cropsell, seedbuy, seedsell)
 ```
