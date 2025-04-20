@@ -14,7 +14,7 @@ new Croptype(name, svgIconForCrop, svgIconForInfectedCrop, svgIconForGrowingCrop
 new Croptype("Carrot", "<svg></svg>", "<svg></svg>", "<svg></svg>", "<svg></svg>", 1, 0.5, 0.2, 0.05)
 ```
 
-# Creating custom Stats(v0.2.0-rc.1 - latest)[[Legacy](https://github.com/MEME-KING16/Over-Complicated-Farm-Game/wiki/Legacy-Modding-documentation#creating-custom-statsadded-v020-rc1)]
+# Creating custom Stats(v0.2.0-rc.1 - latest)[[Legacy](https://github.com/MEME-KING16/Over-Complicated-Farm-Game/wiki/Legacy-Modding-documentation#creating-custom-stats-added-v020-rc1)]
 ```javascript
 new Stat(id, displayName)
 ```
