@@ -30,3 +30,12 @@ new Croptype(name, svg_icon_for_crop, svg_icon_for_infected_crop, cropbuy, crops
 ```javascript
 new Croptype("Carrot", "<svg></svg>", "<svg></svg>", 1, 0.5, 0.2, 0.05)
 ```
+
+# Creating custom Stats (added v0.2.0-rc.1)
+## v0.2.0-rc.1 - latest
+```javascript
+new Stat(id, displayName)
+```
+```javascript
+new Croptype("TimeSpent", "Time Spent Playing")
+```
