@@ -7,7 +7,9 @@ new Advancement(name,condition)
 new Advancement("My New Advancement","game.stats.lifetimewheat > 1000")
 ```
 
-# Creating custom Crops(added v0.2.0-DEV-SNAPSHOT+20250125)
+# [DEPRECATED] Creating custom Crops using `Croptype` (added v0.2.0-DEV-SNAPSHOT+20250125)
+> ⚠️ `Croptype` has been **deprecated** as of v0.2.0-rc.2 and will be removed in a future release.
+> Use `CropType` instead.
 ## v0.2.0-DEV-SNAPSHOT+20250227 - latest
 ```javascript
 new Croptype(name, svgIconForCrop, svgIconForInfectedCrop, svgIconForGrowingCrop, svgIconForInfectedGrowingCrop, cropBuy, cropSell, seedBuy, seedSell)
@@ -44,4 +46,13 @@ new Stat(id, displayName)
 ```
 ```javascript
 new Stat("TimeSpent", "Time Spent Playing")
+```
+
+# Creating custom Crops using `CropType` (added v0.2.0-rc.2)
+## v0.2.0-rc.2 - latest
+```javascript
+new CropType(name, svgIconForCrop, svgIconForInfectedCrop, svgIconForGrowingCrop, svgIconForInfectedGrowingCrop, cropBuy, cropSell, seedBuy, seedSell)
+```
+```javascript
+new CropType("Carrot", "<svg></svg>", "<svg></svg>", "<svg></svg>", "<svg></svg>", 1, 0.5, 0.2, 0.05)
 ```
