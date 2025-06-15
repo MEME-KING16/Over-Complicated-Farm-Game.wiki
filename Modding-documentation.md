@@ -19,5 +19,5 @@ new Croptype("Carrot", "<svg></svg>", "<svg></svg>", "<svg></svg>", "<svg></svg>
 new Stat(id, displayName)
 ```
 ```javascript
-new Croptype("TimeSpent", "Time Spent Playing")
+new Stat("TimeSpent", "Time Spent Playing")
 ```
