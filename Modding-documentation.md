@@ -6,7 +6,7 @@ new Advancement(name,condition)
 new Advancement("My New Advancement","game.stats.lifetimewheat > 1000")
 ```
 
-# Creating custom Crops(v0.2.0-rc.2 - latest)[[Legacy](https://github.com/MEME-KING16/Over-Complicated-Farm-Game/wiki/Legacy-Modding-documentation#creating-custom-cropsadded-v020-rc2)]
+# Creating custom Crops(v0.2.0-rc.2 - latest)[[Legacy](https://github.com/MEME-KING16/Over-Complicated-Farm-Game/wiki/Legacy-Modding-documentation#creating-custom-crops-using-croptype-added-v020-rc2)]
 ```javascript
 new CropType(name, svgIconForCrop, svgIconForInfectedCrop, svgIconForGrowingCrop, svgIconForInfectedGrowingCrop, cropBuy, cropSell, seedBuy, seedSell)
 ```
